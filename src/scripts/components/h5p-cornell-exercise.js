@@ -110,7 +110,7 @@ export default class CornellExercise {
       const message = document.createElement('div');
       const messageText = 'No content was chosen for this exercise';
       console.warn(messageText);
-      message.innerHTML = messageText;
+      message.innerText = messageText;
       exerciseContentLibrary.appendChild(message);
     }
   }

@@ -38,7 +38,7 @@ export default class CornellTitlebar {
     // Date
     const dateDOM = document.createElement('div');
     dateDOM.classList.add('h5p-cornell-date');
-    dateDOM.innerHTML = this.params.dateString;
+    dateDOM.innerText = this.params.dateString;
 
     this.buttonFullscreen = new CornellButton(
       {

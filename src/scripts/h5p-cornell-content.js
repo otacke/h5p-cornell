@@ -62,7 +62,7 @@ export default class CornellContent {
       this.messageBox.classList.add('h5p-cornell-message-box');
       const message = document.createElement('p');
       message.classList.add('h5p-cornell-message');
-      message.innerHTML = this.params.dictionary.get('l10n.noSaveContentState');
+      message.innerText = this.params.dictionary.get('l10n.noSaveContentState');
       this.messageBox.appendChild(message);
       this.content.appendChild(this.messageBox);
     }
