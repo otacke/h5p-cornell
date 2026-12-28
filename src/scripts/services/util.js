@@ -7,6 +7,10 @@ export const extend = (...args) => {
   for (let i = 1; i < args.length; i++) {
     for (let key in args[i]) {
       if (Object.prototype.hasOwnProperty.call(args[i], key)) {
+        if (key === '__proto__' || key === 'constructor') {
+          continue; // Prevent prototype pollution
+        }
+
         if (typeof args[0][key] === 'object' && typeof args[i][key] === 'object') {
           extend(args[0][key], args[i][key]);
         }
